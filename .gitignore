@@ -1,0 +1,16 @@
+.anchor
+.DS_Store
+target/
+node_modules/
+dist/
+build/
+.yarn/
+
+# Solana keys — never commit real keys
+test-ledger/
+*.json
+!tsconfig.json
+!package.json
+!Anchor.toml
+
+.env
